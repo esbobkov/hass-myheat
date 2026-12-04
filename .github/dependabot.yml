@@ -8,3 +8,8 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    ignore:
+      # homeassistant pins pillow exactly (==12.3.0); any attempt to move it
+      # makes the whole uv resolution unsatisfiable. pillow updates arrive
+      # together with the homeassistant pin via pytest-homeassistant-custom-component.
+      - dependency-name: "pillow"
