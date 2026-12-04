@@ -13,6 +13,6 @@ updates:
       # homeassistant пинят ТОЧНО (==). Любая попытка Dependabot поднять их
       # отдельно делает весь uv-резолв невозможным. Обновляются транзитивно —
       # вместе с бампом phcc, когда выходит версия под новый Home Assistant.
-      - dependency-name: "pillow"          # homeassistant==12.3.0
-      - dependency-name: "pytest"          # phcc==9.0.3
-      - dependency-name: "pytest-asyncio"  # phcc==1.4.0
+      - dependency-name: "pillow" # homeassistant==12.3.0
+      - dependency-name: "pytest" # phcc==9.0.3
+      - dependency-name: "pytest-asyncio" # phcc==1.4.0
